@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" fill="none">
+  <!-- Brain/lightbulb circuit icon from Proposal IQ logo -->
+  <circle cx="26" cy="26" r="22" fill="url(#bgCircle)"/>
+  <circle cx="26" cy="26" r="22" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Neural network nodes -->
+  <circle cx="26" cy="12" r="3" fill="#4f8ef7"/>
+  <circle cx="14" cy="22" r="3" fill="#6fa3f9"/>
+  <circle cx="38" cy="22" r="3" fill="#6fa3f9"/>
+  <circle cx="18" cy="35" r="3" fill="#a78bfa"/>
+  <circle cx="34" cy="35" r="3" fill="#a78bfa"/>
+  <circle cx="26" cy="26" r="4" fill="url(#centerGrad)"/>
+
+  <!-- Neural connections -->
+  <line x1="26" y1="12" x2="14" y2="22" stroke="#4f8ef7" stroke-width="1.2" opacity="0.7"/>
+  <line x1="26" y1="12" x2="38" y2="22" stroke="#4f8ef7" stroke-width="1.2" opacity="0.7"/>
+  <line x1="14" y1="22" x2="26" y2="26" stroke="#6fa3f9" stroke-width="1.2" opacity="0.7"/>
+  <line x1="38" y1="22" x2="26" y2="26" stroke="#6fa3f9" stroke-width="1.2" opacity="0.7"/>
+  <line x1="14" y1="22" x2="18" y2="35" stroke="#7b9ef8" stroke-width="1.2" opacity="0.6"/>
+  <line x1="38" y1="22" x2="34" y2="35" stroke="#7b9ef8" stroke-width="1.2" opacity="0.6"/>
+  <line x1="26" y1="26" x2="18" y2="35" stroke="#a78bfa" stroke-width="1.2" opacity="0.7"/>
+  <line x1="26" y1="26" x2="34" y2="35" stroke="#a78bfa" stroke-width="1.2" opacity="0.7"/>
+  <line x1="18" y1="35" x2="34" y2="35" stroke="#a78bfa" stroke-width="1.2" opacity="0.5"/>
+
+  <defs>
+    <radialGradient id="bgCircle" cx="40%" cy="35%">
+      <stop offset="0%" stop-color="#1e2e52"/>
+      <stop offset="100%" stop-color="#0d1525"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="4" y1="4" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f8ef7"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="centerGrad" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#7eb3ff"/>
+      <stop offset="100%" stop-color="#4f8ef7"/>
+    </radialGradient>
+  </defs>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "proposaliq",
+  "version": "1.0.0",
+  "description": "Command-line interface for the Proposal IQ platform",
+  "main": "bin/proposaliq.js",
+  "bin": {
+    "proposaliq": "./bin/proposaliq.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["proposal", "rfp", "cli", "abacus", "ai"],
+  "author": "Proposal IQ",
+  "license": "MIT",
+  "dependencies": {}
+}
