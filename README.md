@@ -1,4 +1,4 @@
-#ProposalIQ
+# ProposalIQ
 An open reference implementation for AI-assisted RFP analysis, compliance review, response drafting, and bid-package export.
 
 ProposalIQ demonstrates the kind of secure, document-centric workflow Vanguard Cloud Services can build for teams preparing responses to requests for proposals (RFPs). It helps users turn RFP documents into structured requirements, evaluate draft-response coverage, surface gaps, build response sections, and export a polished bid package.
